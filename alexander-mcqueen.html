@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Alexander McQueen · Haute Couture</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Montserrat:wght@300;400;500&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* Специфический фон для страницы Маккуина */
+    body {
+      background: linear-gradient(135deg, #2e1a2e, #1a1a1d);
+      color: #f5f0eb;
+    }
+    .navbar {
+      background: rgba(30, 20, 30, 0.75);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(255,255,255,0.1);
+    }
+    .logo, .nav-links a {
+      color: #f5f0eb;
+    }
+    .nav-links a:hover {
+      color: #c9a96e;
+      border-bottom-color: #c9a96e;
+    }
+    .gold {
+      color: #c9a96e;
+    }
+    .section-title {
+      margin-bottom: 2rem;
+    }
+    .mcqueen-hero {
+      min-height: 70vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding-top: 6rem;
+    }
+    .mcqueen-hero h1 {
+      font-size: clamp(4rem, 8vw, 6rem);
+      color: #c9a96e;
+      margin-bottom: 0.5rem;
+    }
+    .mcqueen-hero .subtitle {
+      font-size: 1.5rem;
+      font-weight: 300;
+      opacity: 0.8;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    .timeline {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .timeline-item {
+      display: flex;
+      gap: 2rem;
+      margin-bottom: 2rem;
+    }
+    .timeline-year {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      font-weight: 700;
+      color: #c9a96e;
+      min-width: 80px;
+    }
+    .timeline-text h3 {
+      font-family: var(--font-display);
+      font-size: 1.8rem;
+      margin-bottom: 0.3rem;
+    }
+    .quote-block {
+      background: rgba(255,255,255,0.08);
+      backdrop-filter: blur(8px);
+      border-radius: 20px;
+      padding: 2.5rem;
+      max-width: 750px;
+      margin: 3rem auto;
+      text-align: center;
+      font-family: var(--font-display);
+      font-style: italic;
+      font-size: 1.6rem;
+    }
+    .works-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    .work-item {
+      background: rgba(255,255,255,0.07);
+      backdrop-filter: blur(8px);
+      border-radius: 18px;
+      overflow: hidden;
+    }
+    .work-item img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .work-item p {
+      padding: 1rem;
+      font-weight: 500;
+      text-align: center;
+    }
+    .shows-list {
+      max-width: 700px;
+      margin: 1rem auto;
+      list-style: none;
+    }
+    .shows-list li {
+      margin-bottom: 1.2rem;
+      font-size: 1.1rem;
+      border-left: 4px solid #c9a96e;
+      padding-left: 1.2rem;
+    }
+    @media (max-width: 768px) {
+      .timeline-item {
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <nav class="navbar">
+    <div class="logo">HAUTE COUTURE</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="coco-chanel.html">Chanel</a></li>
+      <li><a href="christian-dior.html">Dior</a></li>
+      <li><a href="alexander-mcqueen.html" class="active">McQueen</a></li>
+    </ul>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="mcqueen-hero">
+    <div>
+      <h1 data-aos="fade-up">Alexander McQueen</h1>
+      <p class="subtitle" data-aos="fade-up" data-aos-delay="100">
+        Lee Alexander McQueen · 1969 – 2010 · United Kingdom<br />
+        «Give me time and I’ll give you a revolution.»
+      </p>
+    </div>
+  </section>
+
+  <!-- ========== BIOGRAPHY (таймлайн) ========== -->
+  <section>
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">Life <span class="gold">milestones</span></h2>
+      <div class="timeline" data-aos="fade-up" data-aos-delay="100">
+        <div class="timeline-item">
+          <div class="timeline-year">1969</div>
+          <div class="timeline-text">
+            <h3>Born in London</h3>
+            <p>Lee Alexander McQueen grew up in a working-class family in Lewisham. He started making dresses for his sisters at a young age.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">1989</div>
+          <div class="timeline-text">
+            <h3>Savile Row apprenticeship</h3>
+            <p>He trained on the prestigious Savile Row, learning bespoke tailoring at Anderson & Sheppard.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">1992</div>
+          <div class="timeline-text">
+            <h3>Central Saint Martins</h3>
+            <p>Graduated with a master's degree. His entire collection was bought by influential stylist Isabella Blow.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">1996</div>
+          <div class="timeline-text">
+            <h3>Givenchy appointment</h3>
+            <p>At age 27, he became the chief designer at Givenchy, succeeding John Galliano.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2001</div>
+          <div class="timeline-text">
+            <h3>VOSS – the asylum show</h3>
+            <p>A groundbreaking presentation where models walked inside a mirrored cube, challenging the very nature of fashion shows.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">2010</div>
+          <div class="timeline-text">
+            <h3>Tragic death</h3>
+            <p>McQueen died at age 40. His final collection, «Plato's Atlantis», was presented posthumously.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FAMOUS QUOTES ========== -->
+  <section>
+    <div class="container">
+      <div class="quote-block" data-aos="zoom-in">
+        «I find beauty in the grotesque, like most artists.»
+      </div>
+      <div class="quote-block" data-aos="zoom-in" data-aos-delay="200">
+        «You’ve got to know the rules to break them. That’s what I’m here for, to demolish the rules but to keep the tradition.»
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== BEST WORKS ========== -->
+  <section>
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">Iconic <span class="gold">creations</span></h2>
+      <div class="works-gallery" data-aos="fade-up" data-aos-delay="100">
+        <div class="work-item">
+          <!-- ВСТАВЬТЕ ФОТО: McQueen bumster trousers -->
+          <img src="image-line/mcqeen.jpg" alt="Bumster trousers" />
+          <p>Bumster Trousers (1995)</p>
+        </div>
+        <div class="work-item">
+          <!-- ВСТАВЬТЕ ФОТО: Armadillo shoes -->
+          <img src="image-line/macquuu2.jpg" alt="Armadillo shoes" />
+          <p>Armadillo Shoes (2010)</p>
+        </div>
+        <div class="work-item">
+          <!-- ВСТАВЬТЕ ФОТО: Plato's Atlantis dress -->
+          <img src="image-line/444.jpg" alt="Plato's Atlantis" />
+          <p>Plato's Atlantis (2010)</p>
+        </div>
+        <div class="work-item">
+          <!-- ВСТАВЬТЕ ФОТО: McQueen skull scarf -->
+          <img src="image-line/5555.jpg" alt="Skull scarf" />
+          <p>Skull Scarf</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== RUNWAY SHOWS ========== -->
+  <section>
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">Legendary <span class="gold">shows</span></h2>
+      <ul class="shows-list" data-aos="fade-up" data-aos-delay="100">
+        <li><strong>1999:</strong> «No.13» – A model was spray-painted by robots live on the runway.</li>
+        <li><strong>2001:</strong> «VOSS» – Models in a mental asylum setting, with a naked Michelle Olley breathing moths.</li>
+        <li><strong>2006:</strong> «Widows of Culloden» – A hologram of Kate Moss floating ethereally.</li>
+        <li><strong>2010:</strong> «Plato's Atlantis» – A digital, underwater fantasy shown live on the internet, blending nature and technology.</li>
+      </ul>
+      <p style="margin-top: 2rem; font-weight: 300;" data-aos="fade-up">
+        McQueen’s shows were visceral art performances that addressed death, nature, and identity, forever changing what a fashion presentation could be.
+      </p>
+    </div>
+  </section>
+
+  <!-- ========== FUN FACTS ========== -->
+  <section>
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">Interesting <span class="gold">facts</span></h2>
+      <div class="facts-list" data-aos="fade-up" data-aos-delay="100">
+        <div class="fact-item">
+          <span class="fact-number">01</span>
+          <p>He embroidered a lock of his own hair into every garment he made for his graduate collection.</p>
+        </div>
+        <div class="fact-item">
+          <span class="fact-number">02</span>
+          <p>McQueen was an avid birdwatcher; birds often appeared in his prints and show themes.</p>
+        </div>
+        <div class="fact-item">
+          <span class="fact-number">03</span>
+          <p>His iconic skull scarf was launched in 2003 and became a global fashion sensation.</p>
+        </div>
+        <div class="fact-item">
+          <span class="fact-number">04</span>
+          <p>He designed the wardrobe for David Bowie's «Earthling» album cover and tour.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer">
+    <div class="footer-content">
+      <p class="footer-credits">
+        This website is a non-commercial educational project created solely for the purpose of demonstrating web development skills (portfolio). All text and visual materials are used for informational and educational purposes under fair use. If you are the copyright holder of any image and object to its use, please contact me at aleksandra8ww@gmail.com, and it will be removed immediately.
+      </p>
+      <p class="footer-copy">© 2025 Haute Couture. Educational project.</p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 800, once: false, mirror: false });
+  </script>
+</body>
+</html>

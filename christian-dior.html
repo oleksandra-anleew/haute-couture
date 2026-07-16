@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Christian Dior · Haute Couture</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Montserrat:wght@300;400;500&family=Playfair+Display:ital,wght@0,500;0,700;1,500&display=swap" rel="stylesheet" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    /* Специфический фон для страницы Диора */
+    body {
+      background: linear-gradient(135deg, #f2e9e4, #b2967d);
+      color: #2e1e2c;
+    }
+    .navbar {
+      background: rgba(242, 233, 228, 0.75);
+      backdrop-filter: blur(18px);
+      border-bottom: 1px solid rgba(0,0,0,0.08);
+    }
+    .logo, .nav-links a {
+      color: #2e1e2c;
+    }
+    .nav-links a:hover {
+      color: #7a2e3b;
+      border-bottom-color: #7a2e3b;
+    }
+    .gold {
+      color: #7a2e3b;
+    }
+    .section-title {
+      margin-bottom: 2rem;
+    }
+    .dior-hero {
+      min-height: 70vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding-top: 6rem;
+    }
+    .dior-hero h1 {
+      font-size: clamp(4rem, 8vw, 6rem);
+      color: #2e1e2c;
+      margin-bottom: 0.5rem;
+    }
+    .dior-hero .subtitle {
+      font-size: 1.5rem;
+      font-weight: 300;
+      opacity: 0.8;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+    .timeline {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .timeline-item {
+      display: flex;
+      gap: 2rem;
+      margin-bottom: 2rem;
+    }
+    .timeline-year {
+      font-family: var(--font-display);
+      font-size: 2rem;
+      font-weight: 700;
+      color: #7a2e3b;
+      min-width: 80px;
+    }
+    .timeline-text h3 {
+      font-family: var(--font-display);
+      font-size: 1.8rem;
+      margin-bottom: 0.3rem;
+    }
+    .quote-block {
+      background: rgba(255,255,255,0.2);
+      backdrop-filter: blur(8px);
+      border-radius: 20px;
+      padding: 2.5rem;
+      max-width: 750px;
+      margin: 3rem auto;
+      text-align: center;
+      font-family: var(--font-display);
+      font-style: italic;
+      font-size: 1.6rem;
+    }
+    .works-gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    .work-item {
+      background: rgba(255,255,255,0.15);
+      backdrop-filter: blur(8px);
+      border-radius: 18px;
+      overflow: hidden;
+    }
+    .work-item img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+    .work-item p {
+      padding: 1rem;
+      font-weight: 500;
+      text-align: center;
+    }
+    .shows-list {
+      max-width: 700px;
+      margin: 1rem auto;
+      list-style: none;
+    }
+    .shows-list li {
+      margin-bottom: 1.2rem;
+      font-size: 1.1rem;
+      border-left: 4px solid #7a2e3b;
+      padding-left: 1.2rem;
+    }
+    @media (max-width: 768px) {
+      .timeline-item {
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <nav class="navbar">
+    <div class="logo">HAUTE COUTURE</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="coco-chanel.html">Chanel</a></li>
+      <li><a href="christian-dior.html" class="active">Dior</a></li>
+      <li><a href="alexander-mcqueen.html">McQueen</a></li>
+    </ul>
+  </nav>
+
+  <!-- ========== HERO ========== -->
+  <section class="dior-hero">
+    <div>
+      <h1 data-aos="fade-up">Christian Dior</h1>
+      <p class="subtitle" data-aos="fade-up" data-aos-delay="100">
+        1905 – 1957 · France<br />
+        «Happiness is the secret to beauty.»
+      </p>
+    </div>
+  </section>
+
+  <!-- ========== BIOGRAPHY (таймлайн) ========== -->
+  <section>
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">Life <span class="gold">milestones</span></h2>
+      <div class="timeline" data-aos="fade-up" data-aos-delay="100">
+        <div class="timeline-item">
+          <div class="timeline-year">1905</div>
+          <div class="timeline-text">
+            <h3>Born in Granville, France</h3>
+            <p>Christian Dior grew up in a wealthy family that encouraged his artistic inclinations.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">1935</div>
+          <div class="timeline-text">
+            <h3>Illustrator & assistant</h3>
+            <p>He sold fashion sketches and later worked as an assistant designer for Robert Piguet.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">1946</div>
+          <div class="timeline-text">
+            <h3>Founding of the House of Dior</h3>
+            <p>Backed by Marcel Boussac, he established his own couture house at 30 Avenue Montaigne.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">1947</div>
+          <div class="timeline-text">
+            <h3>The «New Look» revolution</h3>
+            <p>His first collection redefined post-war femininity with tiny waists and voluminous skirts. The «Bar» suit became iconic.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">1950s</div>
+          <div class="timeline-text">
+            <h3>Global expansion</h3>
+            <p>He opened boutiques worldwide, launched perfumes like «Miss Dior», and dressed royalty and Hollywood stars.</p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-year">1957</div>
+          <div class="timeline-text">
+            <h3>Untimely death</h3>
+            <p>He died of a heart attack at age 52, leaving the house in the hands of young Yves Saint Laurent.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FAMOUS QUOTES ========== -->
+  <section>
+    <div class="container">
+      <div class="quote-block" data-aos="zoom-in">
+        «A woman's dress is a permanent revelation of her most secret self.»
+      </div>
+      <div class="quote-block" data-aos="zoom-in" data-aos-delay="200">
+        «Zest is the secret of all beauty. There is no beauty that is attractive without zest.»
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== BEST WORKS ========== -->
+  <section>
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">Iconic <span class="gold">creations</span></h2>
+      <div class="works-gallery" data-aos="fade-up" data-aos-delay="100">
+        <div class="work-item">
+          <!-- ВСТАВЬТЕ ФОТО: «Bar suit» Dior -->
+          <img src="https://hips.hearstapps.com/hmg-prod/images/bar-haute-couture-spring-summer-1947-association-willy-maywald-adagp-681c4650c7d51.jpg?crop=1.00xw:1.00xh;0,0&resize=1200:*" alt="Bar suit" />
+          <p>The «Bar» Suit (1947)</p>
+          <p style="font-size: 7px; color:rgb(95, 11, 11);">Illustration: Dior Bar JacketSource: Vogue México (vogue.mx)Copyright holder: © Christian Dior / Vogue</p>
+        </div>
+        <div class="work-item">
+          <!-- ВСТАВЬТЕ ФОТО: Dior New Look dress -->
+          <img src="image-line/dior2.jpg" alt="New Look dress" />
+          <p>New Look Silhouette</p>
+        </div>
+        <div class="work-item">
+          <!-- ВСТАВЬТЕ ФОТО: Miss Dior perfume -->
+          <img src="image-line/BED4AE61-6AA8-41BC-B6AC-1D10B815079E_1_201_a.jpeg" alt="Miss Dior" />
+          <p>Miss Dior Perfume (1947)</p>
+        </div>
+        <div class="work-item">
+          <!-- ВСТАВЬТЕ ФОТО: Dior evening gown -->
+          <img src="image-line/dior3.jpg" alt="Dior evening gown" />
+          <p>Venus Evening Gown</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== RUNWAY SHOWS ========== -->
+  <section>
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">Legendary <span class="gold">shows</span></h2>
+      <ul class="shows-list" data-aos="fade-up" data-aos-delay="100">
+        <li><strong>1947:</strong> The «New Look» show – a sensation that revived Paris as the capital of fashion after WWII.</li>
+        <li><strong>1954:</strong> The «H-Line» collection – shifting from voluminous skirts to a more streamlined silhouette.</li>
+        <li><strong>1955:</strong> Y-line and A-line collections, showing his constant reinvention of shape.</li>
+        <li><strong>1957:</strong> His final collection, presented just weeks before his death, emphasised tunics and slender dresses.</li>
+      </ul>
+      <p style="margin-top: 2rem; font-weight: 300;" data-aos="fade-up">
+        Dior’s shows were grand, theatrical presentations held in the salons of Avenue Montaigne, where each garment was a work of art.
+      </p>
+    </div>
+  </section>
+
+  <!-- ========== FUN FACTS ========== -->
+  <section>
+    <div class="container">
+      <h2 class="section-title" data-aos="fade-up">Interesting <span class="gold">facts</span></h2>
+      <div class="facts-list" data-aos="fade-up" data-aos-delay="100">
+        <div class="fact-item">
+          <span class="fact-number" style="color: #2c2c2c;">01</span>
+          <p>He was deeply superstitious and always included a sprig of lily of the valley in his shows.</p>
+        </div>
+        <div class="fact-item">
+          <span class="fact-number" style="color: #2c2c2c;">02</span>
+          <p>Dior’s younger sister, Catherine, inspired the perfume «Miss Dior» and was a resistance fighter.</p>
+        </div>
+        <div class="fact-item">
+          <span class="fact-number" style="color: #2c2c2c;">03</span>
+          <p>The «New Look» used up to 20 yards of fabric for a single dress – a shocking luxury after wartime rationing.</p>
+        </div>
+        <div class="fact-item">
+          <span class="fact-number" style="color: #2c2c2c;">04</span>
+          <p>He designed costumes for films, including Marlene Dietrich's wardrobe in «Stage Fright».</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="site-footer" style="background-color: #3d2b3f; color:#f5f0eb;">
+    <div class="footer-content">
+      <p class="footer-credits">
+        This website is a non-commercial educational project created solely for the purpose of demonstrating web development skills (portfolio). All text and visual materials are used for informational and educational purposes under fair use. If you are the copyright holder of any image and object to its use, please contact me at aleksandra8ww@gmail.com, and it will be removed immediately.
+      </p>
+      <p class="footer-copy">© 2025 Haute Couture. Educational project.</p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 800, once: false, mirror: false });
+  </script>
+</body>
+</html>
